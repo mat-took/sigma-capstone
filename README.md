@@ -1,0 +1,1 @@
+After you create a virtual environment with the requirements, run sphinx_game.py in your terminal.
