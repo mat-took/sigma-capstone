@@ -28,7 +28,7 @@ riddle_dict = {
         "answer": ["book", "a book", "books"]
     },
     6: {
-        "riddle": "I am the devourer of all things: birds, beasts, trees, and flowers. I gnaw iron, bite steel, and grind hard stones to meal.",
+        "riddle": "I am the devourer of all things: birds, beasts, trees, and flowers. I gnaw iron and grind hard stones to meal.",
         "answer": ["time", "the time"]
     },
     7: {
@@ -44,11 +44,11 @@ riddle_dict = {
         "answer": ["coffin", "a coffin", "casket", "a casket"]
     },
     10: {
-        "riddle": "I have no wings, but I fly. I have no eyes, but I cry.",
+        "riddle": "I have no wings, but I cruise the skies. I have no eyes, but I cry.",
         "answer": ["cloud", "a cloud", "clouds"]
     },
     11: {
-        "riddle": "I build castles, yet tear down mountains. I make some men blind, and others see.",
+        "riddle": "I build castles, yet tear down mountains. I make some men blind, and others see what's not there.",
         "answer": ["sand", "the sand"]
     },
     12: {
@@ -68,8 +68,8 @@ riddle_dict = {
         "answer": ["coal", "charcoal", "a piece of coal"]
     },
     16: {
-        "riddle": "I have a thousand legs but cannot move. I have a long neck but no head. I am well acquainted with the floors of man. What am I?",
-        "answer": ["broom", "a broom"]
+        "riddle": "I have a thousand legs, glide across the floor, but cannot move. What am I?",
+        "answer": ["broom", "a broom", "a broomstick", "broomstick"]
     },
     17: {
         "riddle": "Feed me and I will live, give me a drink and I will die. What am I?",
